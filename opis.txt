@@ -1,0 +1,13 @@
+Rozwiązanie będzie składało się z kilku kroków: 
+
++) Uczestnik otrzymuje fałszywego e-maila phishingowego z linkiem do podejrzanej strony 
+
++) Należy zidentyfikować, co w treści maila jest podejrzane (np. błędy językowe, nietypowy adres nadawcy) 
+
++) Po kliknięciu linku, analiza strony internetowej (np. kodu źródłowego) prowadzi do znalezienia ukrytej wiadomości z flagą 
+
+ 
+
+Infra: 
+
+Link do challange’u z info, base64 flaga 

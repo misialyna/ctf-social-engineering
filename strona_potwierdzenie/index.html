@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planowanie Twoich Podróży</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to right, #e3f2fd, #ffffff);
+            color: #333;
+            background-image: url('data:image/png;U0NDVEZ7cGhpc2hpbmdfZGV0ZWN0ZWR9'); 
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+
+        header {
+            background-color: #0056b3;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header .logo {
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        header .logo img {
+            width: 30px;
+            height: 30px;
+            margin-right: 10px;
+        }
+
+        header nav {
+            display: flex;
+            gap: 20px;
+        }
+
+        header nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(120deg, rgba(240, 248, 255, 0.8), rgba(255, 255, 255, 0.9));
+            box-shadow: inset 0 -4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+            color: #0056b3;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .hero .cta-button {
+            background-color: #0056b3;
+            color: white;
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .hero .cta-button:hover {
+            background-color: #003f7f;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 50px 20px;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: inset 0 -2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature {
+            text-align: center;
+            max-width: 300px;
+        }
+
+        .feature img {
+            width: 90px;
+            margin-bottom: 20px;
+            border: 2px solid #0056b3;
+            border-radius: 50%;
+            padding: 5px;
+            background-color: white;
+        }
+
+        .feature h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #0056b3;
+        }
+
+        .feature p {
+            color: #555;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        footer nav a {
+            color: #64b5f6;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer nav a:hover {
+            text-decoration: underline;
+        }
+
+        .login-section {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(to right, #f8f9fa, #e8f0fe);
+        }
+
+        .login-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+            width: 400px;
+            text-align: center;
+        }
+
+        .login-container h2 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #0056b3;
+        }
+
+        .login-container input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .login-container button {
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .login-container button:hover {
+            background-color: #003f7f;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="airplane-icon.png" alt="Samolot">
+            Cyber Security Capture The Flag
+        </div>
+        <nav>
+            <a href="#about">O nas</a>
+            <a href="#destinations">Regulamin</a>
+            <a href="#contact">Kontakt</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Zdobywaj doświadczenie, które pozostanie na zawsze</h1>
+        <p>Zapisz się już dziś na kolejną edycję zawodów Capture The Flag!</p>
+        <a href="login.html" class="cta-button">Rozpocznij teraz</a>
+    </section>
+
+    <section id="destinations" class="features">
+        <div class="feature">
+            <img src="clipboard-list-outline.png" alt="Poprzednie edycje">
+            <h3>Poprzednie edycje</h3>
+            <p>Sprawdź się rozwiązując zadania z poprzednich edycji!</p>
+        </div>
+        <div class="feature">
+            <img src="calendar.png" alt="Sprawdź datę najbliższych zawodów">
+            <h3>Sprawdź datę najbliższych zawodów</h3>
+            <p>Przeżyj to jeszcze raz lub spróbuj po raz pierwszy.</p>
+        </div>
+        <div class="feature">
+            <img src="ranking.png" alt="Tablica wyników">
+            <h3>Tablica wyników</h3>
+            <p>Sprawdź wyniki poprzednich edycji.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Koło Naukowe Cyber Security. Wszystkie prawa zastrzeżone.</p>
+        <nav>
+            <a href="#terms">Regulamin</a>
+            <a href="#privacy">Polityka Prywatności</a>
+            <a href="#cookies">Polityka Cookies</a>
+        </nav>
+    </footer>
+</body>
+</html>
